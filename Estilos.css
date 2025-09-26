@@ -1,0 +1,44 @@
+/* Estilo general del cuerpo */
+body {
+  font-family: Times New Roman, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+
+/* Encabezado */
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+}
+
+/* Navegación */
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Sección principal */
+section {
+  background-color: white;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* Pie de página */
+footer {
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #555;
+}
